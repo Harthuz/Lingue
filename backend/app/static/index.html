@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f3f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15141b" media="(prefers-color-scheme: dark)">
+  <title>Lingue</title>
+  <link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header id="top" hidden>
+    <a class="brand" href="#/hoje">Lingue</a>
+    <div id="langs" class="langs" role="group" aria-label="Idioma de estudo"></div>
+    <a class="gear" href="#/ajustes">Ajustes</a>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="nav" aria-label="Principal" hidden>
+    <a href="#/hoje">Hoje</a>
+    <a href="#/praticar">Praticar</a>
+    <a href="#/escrita">Escrita</a>
+    <a href="#/conversa">Conversa</a>
+    <a href="#/progresso">Progresso</a>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

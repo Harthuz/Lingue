@@ -1,0 +1,1238 @@
+{
+  "schema_version": 1,
+  "language": "es",
+  "source": "seed",
+  "concepts": [
+    {
+      "key": "llevar_gerundio",
+      "term": "llevar + tempo + gerúndio",
+      "kind": "grammar",
+      "explanation": "Expressa há quanto tempo uma ação acontece: Llevo dos meses estudiando.",
+      "translation": "fazer algo há (tempo)"
+    },
+    {
+      "key": "preterito_indefinido",
+      "term": "pretérito indefinido",
+      "kind": "grammar",
+      "explanation": "Ação concluída no passado: hablé, comí, fui.",
+      "translation": null
+    },
+    {
+      "key": "aunque_modo",
+      "term": "aunque + indicativo / subjuntivo",
+      "kind": "grammar",
+      "explanation": "Com fato conhecido usa-se indicativo (aunque es caro); com hipótese, subjuntivo (aunque llueva).",
+      "translation": null
+    },
+    {
+      "key": "falsos_amigos",
+      "term": "falsos amigos",
+      "kind": "vocabulary",
+      "explanation": "Palavras parecidas com o português, mas com outro sentido: exquisito = delicioso, apellido = sobrenome.",
+      "translation": null
+    },
+    {
+      "key": "olvidar_olvidarse",
+      "term": "olvidar / olvidarse de / se me olvidó",
+      "kind": "grammar",
+      "explanation": "Três construções para esquecer: olvidé la llave, me olvidé de la llave, se me olvidó la llave.",
+      "translation": "esquecer"
+    },
+    {
+      "key": "fonetica_r_rr",
+      "term": "r / rr",
+      "kind": "phonetic",
+      "explanation": "Entre vogais, r é um toque simples (pero) e rr é vibrante (perro).",
+      "translation": null
+    },
+    {
+      "key": "fonetica_acento",
+      "term": "sílaba tônica",
+      "kind": "phonetic",
+      "explanation": "O acento muda o sentido: hablo (eu falo) e habló (ele falou).",
+      "translation": null
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "A menudo",
+      "translation": "Frequentemente",
+      "pronunciation": "a me-NÚ-do",
+      "examples": [
+        {
+          "text": "Voy al gimnasio a menudo.",
+          "translation": "Vou à academia frequentemente."
+        },
+        {
+          "text": "A menudo leo antes de dormir.",
+          "translation": "Frequentemente leio antes de dormir."
+        }
+      ]
+    },
+    {
+      "term": "Apenas",
+      "translation": "Mal / somente",
+      "pronunciation": "a-PÊ-nas",
+      "examples": [
+        {
+          "text": "Apenas pude dormir.",
+          "translation": "Mal consegui dormir."
+        },
+        {
+          "text": "Tengo apenas diez minutos.",
+          "translation": "Tenho somente dez minutos."
+        }
+      ]
+    },
+    {
+      "term": "Aunque",
+      "translation": "Embora",
+      "pronunciation": "ÁUN-ke",
+      "examples": [
+        {
+          "text": "Aunque llueva, saldré.",
+          "translation": "Embora chova, sairei."
+        },
+        {
+          "text": "Me gusta, aunque es caro.",
+          "translation": "Gosto, embora seja caro."
+        }
+      ]
+    },
+    {
+      "term": "Mientras",
+      "translation": "Enquanto",
+      "pronunciation": "MIÊN-tras",
+      "examples": [
+        {
+          "text": "Escucho música mientras trabajo.",
+          "translation": "Escuto música enquanto trabalho."
+        },
+        {
+          "text": "Cocina mientras yo estudio.",
+          "translation": "Cozinhe enquanto eu estudo."
+        }
+      ]
+    },
+    {
+      "term": "Todavía",
+      "translation": "Ainda",
+      "pronunciation": "to-da-VÍ-a",
+      "examples": [
+        {
+          "text": "Todavía no he comido.",
+          "translation": "Ainda não comi."
+        },
+        {
+          "text": "Todavía tengo tiempo.",
+          "translation": "Ainda tenho tempo."
+        }
+      ]
+    },
+    {
+      "term": "Sin embargo",
+      "translation": "Entretanto",
+      "pronunciation": "sin em-BAR-go",
+      "examples": [
+        {
+          "text": "Es difícil; sin embargo, lo intentaré.",
+          "translation": "É difícil; entretanto, tentarei."
+        },
+        {
+          "text": "Estaba cansado; sin embargo, fui.",
+          "translation": "Estava cansado; entretanto, fui."
+        }
+      ]
+    },
+    {
+      "term": "De repente",
+      "translation": "De repente",
+      "pronunciation": "de re-PÊN-te",
+      "examples": [
+        {
+          "text": "De repente empezó a llover.",
+          "translation": "De repente começou a chover."
+        },
+        {
+          "text": "De repente escuché un ruido.",
+          "translation": "De repente ouvi um barulho."
+        }
+      ]
+    },
+    {
+      "term": "Darme cuenta",
+      "translation": "Perceber",
+      "pronunciation": "DAR-me KUÊN-ta",
+      "examples": [
+        {
+          "text": "Acabo de darme cuenta del error.",
+          "translation": "Acabei de perceber o erro."
+        },
+        {
+          "text": "Lo hice sin darme cuenta.",
+          "translation": "Fiz isso sem perceber."
+        }
+      ]
+    },
+    {
+      "term": "Equivocarse",
+      "translation": "Enganar-se",
+      "pronunciation": "e-ki-vo-KAR-se",
+      "examples": [
+        {
+          "text": "Es normal equivocarse.",
+          "translation": "É normal se enganar."
+        },
+        {
+          "text": "No hay que temer equivocarse.",
+          "translation": "Não é preciso ter medo de errar."
+        }
+      ]
+    },
+    {
+      "term": "Aprovechar",
+      "translation": "Aproveitar",
+      "pronunciation": "a-pro-ve-TCHAR",
+      "examples": [
+        {
+          "text": "Quiero aprovechar el día.",
+          "translation": "Quero aproveitar o dia."
+        },
+        {
+          "text": "Debemos aprovechar esta oportunidad.",
+          "translation": "Devemos aproveitar esta oportunidade."
+        }
+      ]
+    },
+    {
+      "term": "Acordarse",
+      "translation": "Lembrar-se",
+      "pronunciation": "a-kor-DAR-se",
+      "examples": [
+        {
+          "text": "Es difícil acordarse de todo.",
+          "translation": "É difícil lembrar de tudo."
+        },
+        {
+          "text": "Hay que acordarse de llamar.",
+          "translation": "É preciso lembrar de ligar."
+        }
+      ]
+    },
+    {
+      "term": "Lograr",
+      "translation": "Conseguir",
+      "pronunciation": "lo-GRAR",
+      "examples": [
+        {
+          "text": "Espero lograr mi objetivo.",
+          "translation": "Espero alcançar meu objetivo."
+        },
+        {
+          "text": "Puedes lograrlo con práctica.",
+          "translation": "Você pode conseguir com prática."
+        }
+      ]
+    },
+    {
+      "term": "Suponer",
+      "translation": "Supor",
+      "pronunciation": "su-po-NER",
+      "examples": [
+        {
+          "text": "No debemos suponer nada.",
+          "translation": "Não devemos supor nada."
+        },
+        {
+          "text": "Es fácil suponer que todo va bien.",
+          "translation": "É fácil supor que tudo vai bem."
+        }
+      ]
+    },
+    {
+      "term": "Soler",
+      "translation": "Costumar",
+      "pronunciation": "so-LER",
+      "examples": [
+        {
+          "text": "Suelo caminar por la mañana.",
+          "translation": "Costumo caminhar de manhã."
+        },
+        {
+          "text": "Ella suele llegar temprano.",
+          "translation": "Ela costuma chegar cedo."
+        }
+      ]
+    },
+    {
+      "term": "Echar de menos",
+      "translation": "Sentir saudade",
+      "pronunciation": "e-TCHAR de MÊ-nos",
+      "examples": [
+        {
+          "text": "Voy a echar de menos a mis amigos.",
+          "translation": "Vou sentir saudade dos meus amigos."
+        },
+        {
+          "text": "Te echo de menos.",
+          "translation": "Sinto sua falta."
+        }
+      ]
+    },
+    {
+      "term": "Tener ganas de",
+      "translation": "Estar com vontade de",
+      "pronunciation": "te-NER GA-nas de",
+      "examples": [
+        {
+          "text": "Tengo ganas de viajar.",
+          "translation": "Estou com vontade de viajar."
+        },
+        {
+          "text": "¿Tienes ganas de salir?",
+          "translation": "Você está com vontade de sair?"
+        }
+      ]
+    },
+    {
+      "term": "Me cuesta",
+      "translation": "Tenho dificuldade",
+      "pronunciation": "me KUÊS-ta",
+      "examples": [
+        {
+          "text": "Me cuesta hablar rápido.",
+          "translation": "Tenho dificuldade para falar rápido."
+        },
+        {
+          "text": "Me cuesta levantarme temprano.",
+          "translation": "Tenho dificuldade para acordar cedo."
+        }
+      ]
+    },
+    {
+      "term": "Por lo menos",
+      "translation": "Pelo menos",
+      "pronunciation": "por lo MÊ-nos",
+      "examples": [
+        {
+          "text": "Estudia por lo menos una hora.",
+          "translation": "Estude pelo menos uma hora."
+        },
+        {
+          "text": "Por lo menos lo intentamos.",
+          "translation": "Pelo menos tentamos."
+        }
+      ]
+    },
+    {
+      "term": "Resulta que",
+      "translation": "Acontece que",
+      "pronunciation": "re-SUL-ta ke",
+      "examples": [
+        {
+          "text": "Resulta que no había nadie.",
+          "translation": "Acontece que não havia ninguém."
+        },
+        {
+          "text": "Resulta que ya lo conocía.",
+          "translation": "Acontece que eu já o conhecia."
+        }
+      ]
+    },
+    {
+      "term": "Acabar de",
+      "translation": "Acabar de fazer algo",
+      "pronunciation": "a-ka-BAR de",
+      "examples": [
+        {
+          "text": "Acabo de llegar a casa.",
+          "translation": "Acabei de chegar em casa."
+        },
+        {
+          "text": "Acabamos de terminar el trabajo.",
+          "translation": "Acabamos de terminar o trabalho."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "external_id": "es-matching-001",
+      "type": "matching",
+      "difficulty": "beginner",
+      "concepts": [
+        "a_menudo",
+        "todavia",
+        "aunque",
+        "mientras",
+        "sin_embargo"
+      ],
+      "prompt": "Ligue cada expressão ao seu significado.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "a menudo",
+            "right": "frequentemente"
+          },
+          {
+            "left": "todavía",
+            "right": "ainda"
+          },
+          {
+            "left": "aunque",
+            "right": "embora"
+          },
+          {
+            "left": "mientras",
+            "right": "enquanto"
+          },
+          {
+            "left": "sin embargo",
+            "right": "entretanto"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "es-matching-002",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "lograr",
+        "soler",
+        "suponer",
+        "aprovechar",
+        "equivocarse"
+      ],
+      "prompt": "Ligue cada verbo ao seu significado.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "lograr",
+            "right": "conseguir"
+          },
+          {
+            "left": "soler",
+            "right": "costumar"
+          },
+          {
+            "left": "suponer",
+            "right": "supor"
+          },
+          {
+            "left": "aprovechar",
+            "right": "aproveitar"
+          },
+          {
+            "left": "equivocarse",
+            "right": "enganar-se"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "es-matching-003",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "echar_de_menos",
+        "tener_ganas_de",
+        "me_cuesta",
+        "resulta_que",
+        "acabar_de"
+      ],
+      "prompt": "Ligue a frase à tradução.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "Te echo de menos",
+            "right": "Sinto sua falta"
+          },
+          {
+            "left": "Tengo ganas de salir",
+            "right": "Estou com vontade de sair"
+          },
+          {
+            "left": "Me cuesta dormir",
+            "right": "Tenho dificuldade para dormir"
+          },
+          {
+            "left": "Acabo de llegar",
+            "right": "Acabei de chegar"
+          },
+          {
+            "left": "Resulta que no vino",
+            "right": "Acontece que não veio"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "es-matching-004",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "falsos_amigos"
+      ],
+      "prompt": "Cuidado com os falsos amigos: ligue ao significado real.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "exquisito",
+            "right": "delicioso"
+          },
+          {
+            "left": "apellido",
+            "right": "sobrenome"
+          },
+          {
+            "left": "vaso",
+            "right": "copo"
+          },
+          {
+            "left": "largo",
+            "right": "comprido"
+          },
+          {
+            "left": "oficina",
+            "right": "escritório"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "es-cloze-001",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "llevar_gerundio"
+      ],
+      "prompt": "Llevo dos meses ___ español.",
+      "payload": {
+        "accepted_answers": [
+          "estudiando",
+          "aprendiendo"
+        ],
+        "translation": "Estou estudando espanhol há dois meses.",
+        "explanation": "Llevar + tempo + gerúndio expressa duração."
+      }
+    },
+    {
+      "external_id": "es-cloze-002",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "soler"
+      ],
+      "prompt": "Los domingos ___ comer con mi familia. (yo, soler)",
+      "payload": {
+        "accepted_answers": [
+          "suelo"
+        ],
+        "translation": "Aos domingos costumo almoçar com minha família.",
+        "explanation": "Soler muda o → ue: suelo, sueles, suele, solemos."
+      }
+    },
+    {
+      "external_id": "es-cloze-003",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "aunque",
+        "aunque_modo"
+      ],
+      "prompt": "No sé qué tiempo hará mañana, pero aunque ___, iremos a la playa.",
+      "payload": {
+        "options": [
+          "llueve",
+          "llueva",
+          "lloverá"
+        ],
+        "accepted_answers": [
+          "llueva"
+        ],
+        "translation": "Não sei que tempo fará amanhã, mas mesmo que chova iremos à praia.",
+        "explanation": "É uma hipótese sobre o futuro: aunque + subjuntivo."
+      }
+    },
+    {
+      "external_id": "es-cloze-004",
+      "type": "cloze",
+      "difficulty": "beginner",
+      "concepts": [
+        "a_menudo"
+      ],
+      "prompt": "No voy al cine muy ___; quizá una vez al año.",
+      "payload": {
+        "options": [
+          "a menudo",
+          "mientras",
+          "todavía"
+        ],
+        "accepted_answers": [
+          "a menudo"
+        ],
+        "translation": "Não vou muito ao cinema; talvez uma vez por ano.",
+        "explanation": "A menudo indica frequência."
+      }
+    },
+    {
+      "external_id": "es-cloze-005",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "lograr"
+      ],
+      "prompt": "Después de tres intentos, por fin ___ aprobar el examen. (yo, lograr)",
+      "payload": {
+        "accepted_answers": [
+          "logré"
+        ],
+        "translation": "Depois de três tentativas, finalmente consegui passar na prova.",
+        "explanation": "Lograr + infinitivo, sem preposição. Pretérito: logré."
+      }
+    },
+    {
+      "external_id": "es-cloze-006",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "acabar_de"
+      ],
+      "prompt": "No tengo hambre: acabo ___ comer.",
+      "payload": {
+        "options": [
+          "de",
+          "a",
+          "por"
+        ],
+        "accepted_answers": [
+          "de"
+        ],
+        "translation": "Não estou com fome: acabei de comer.",
+        "explanation": "Acabar de + infinitivo: ação muito recente, com acabar no presente."
+      }
+    },
+    {
+      "external_id": "es-word_order-001",
+      "type": "word_order",
+      "difficulty": "intermediate",
+      "concepts": [
+        "llevar_gerundio"
+      ],
+      "prompt": "Monte a frase na ordem correta.",
+      "payload": {
+        "tokens": [
+          "años",
+          "aquí",
+          "tres",
+          "llevo",
+          "trabajando"
+        ],
+        "accepted_answers": [
+          "Llevo tres años trabajando aquí.",
+          "Llevo trabajando aquí tres años."
+        ],
+        "translation": "Trabalho aqui há três anos."
+      }
+    },
+    {
+      "external_id": "es-word_order-002",
+      "type": "word_order",
+      "difficulty": "intermediate",
+      "concepts": [
+        "me_cuesta"
+      ],
+      "prompt": "Monte a frase na ordem correta.",
+      "payload": {
+        "tokens": [
+          "cuesta",
+          "los",
+          "mucho",
+          "nombres",
+          "me",
+          "recordar"
+        ],
+        "accepted_answers": [
+          "Me cuesta mucho recordar los nombres."
+        ],
+        "translation": "Tenho muita dificuldade para lembrar os nomes."
+      }
+    },
+    {
+      "external_id": "es-word_order-003",
+      "type": "word_order",
+      "difficulty": "intermediate",
+      "concepts": [
+        "sin_embargo"
+      ],
+      "prompt": "Monte a frase na ordem correta.",
+      "payload": {
+        "tokens": [
+          "fui",
+          "embargo",
+          "cansado",
+          "sin",
+          "trabajar",
+          "estaba",
+          "a"
+        ],
+        "accepted_answers": [
+          "Estaba cansado; sin embargo, fui a trabajar."
+        ],
+        "translation": "Estava cansado; entretanto, fui trabalhar."
+      }
+    },
+    {
+      "external_id": "es-error_correction-001",
+      "type": "error_correction",
+      "difficulty": "intermediate",
+      "concepts": [
+        "olvidar_olvidarse",
+        "preterito_indefinido"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "Yo olvidó la frase.",
+        "accepted_answers": [
+          "Yo olvidé la frase.",
+          "Olvidé la frase.",
+          "Se me olvidó la frase.",
+          "Me olvidé de la frase."
+        ],
+        "explanation": "Na primeira pessoa: olvidé. “Se me olvidó” também funciona, porque aí o sujeito é la frase."
+      }
+    },
+    {
+      "external_id": "es-error_correction-002",
+      "type": "error_correction",
+      "difficulty": "intermediate",
+      "concepts": [
+        "me_cuesta"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "Yo cuesto hablar rápido.",
+        "accepted_answers": [
+          "Me cuesta hablar rápido.",
+          "A mí me cuesta hablar rápido."
+        ],
+        "explanation": "Costar funciona como gustar: me cuesta + infinitivo."
+      }
+    },
+    {
+      "external_id": "es-error_correction-003",
+      "type": "error_correction",
+      "difficulty": "intermediate",
+      "concepts": [
+        "darme_cuenta"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "No me di cuenta que era tarde.",
+        "accepted_answers": [
+          "No me di cuenta de que era tarde."
+        ],
+        "explanation": "Na norma culta: darse cuenta de que."
+      }
+    },
+    {
+      "external_id": "es-error_correction-004",
+      "type": "error_correction",
+      "difficulty": "beginner",
+      "concepts": [
+        "echar_de_menos"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "Echo de menos mi madre.",
+        "accepted_answers": [
+          "Echo de menos a mi madre."
+        ],
+        "explanation": "Objeto direto de pessoa leva a preposição a."
+      }
+    },
+    {
+      "external_id": "es-transformation-001",
+      "type": "transformation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "preterito_indefinido",
+        "darme_cuenta"
+      ],
+      "prompt": "Passe para o pretérito indefinido, trocando hoy por ayer.",
+      "payload": {
+        "sentence": "Hoy me doy cuenta del problema.",
+        "accepted_answers": [
+          "Ayer me di cuenta del problema."
+        ],
+        "explanation": "Dar no pretérito: di, diste, dio."
+      }
+    },
+    {
+      "external_id": "es-transformation-002",
+      "type": "transformation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "soler"
+      ],
+      "prompt": "Reescreva usando soler, sem normalmente.",
+      "payload": {
+        "sentence": "Normalmente desayuno a las siete.",
+        "accepted_answers": [
+          "Suelo desayunar a las siete."
+        ],
+        "explanation": "Soler + infinitivo já traz a ideia de hábito."
+      }
+    },
+    {
+      "external_id": "es-transformation-003",
+      "type": "transformation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "llevar_gerundio"
+      ],
+      "prompt": "Reescreva com llevar + gerúndio.",
+      "payload": {
+        "sentence": "Estudio español desde hace un año.",
+        "accepted_answers": [
+          "Llevo un año estudiando español.",
+          "Llevo estudiando español un año."
+        ],
+        "explanation": "Llevo + tempo + gerúndio."
+      }
+    },
+    {
+      "external_id": "es-written_translation-001",
+      "type": "written_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "tener_ganas_de",
+        "aunque"
+      ],
+      "prompt": "Traduza a frase.",
+      "payload": {
+        "sentence": "Estou com vontade de viajar, embora não tenha dinheiro.",
+        "accepted_answers": [
+          "Tengo ganas de viajar, aunque no tengo dinero.",
+          "Tengo ganas de viajar, aunque no tenga dinero."
+        ],
+        "explanation": "Como é um fato conhecido, o indicativo (no tengo) é o mais comum."
+      }
+    },
+    {
+      "external_id": "es-written_translation-002",
+      "type": "written_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "todavia",
+        "acordarse"
+      ],
+      "prompt": "Traduza a frase.",
+      "payload": {
+        "sentence": "Ainda me lembro daquele dia.",
+        "accepted_answers": [
+          "Todavía me acuerdo de aquel día.",
+          "Aún me acuerdo de aquel día.",
+          "Todavía recuerdo aquel día.",
+          "Aún recuerdo aquel día."
+        ],
+        "explanation": "Acordarse de, mas recordar sem preposição."
+      }
+    },
+    {
+      "external_id": "es-guided_writing-001",
+      "type": "guided_writing",
+      "difficulty": "intermediate",
+      "concepts": [
+        "soler",
+        "a_menudo",
+        "mientras"
+      ],
+      "prompt": "Descreva sua rotina de um dia de semana.",
+      "payload": {
+        "required_terms": [
+          "suelo",
+          "a menudo",
+          "mientras"
+        ],
+        "min_words": 50,
+        "hint": "Comece pela manhã e use pelo menos um verbo reflexivo: me levanto, me ducho."
+      }
+    },
+    {
+      "external_id": "es-guided_writing-002",
+      "type": "guided_writing",
+      "difficulty": "advanced",
+      "concepts": [
+        "lograr",
+        "me_cuesta",
+        "sin_embargo"
+      ],
+      "prompt": "Conte algo difícil que você conseguiu fazer.",
+      "payload": {
+        "required_terms": [
+          "me costó",
+          "sin embargo",
+          "logré"
+        ],
+        "min_words": 70
+      }
+    },
+    {
+      "external_id": "es-diary-001",
+      "type": "diary",
+      "difficulty": "intermediate",
+      "concepts": [
+        "preterito_indefinido"
+      ],
+      "prompt": "Escreva sobre o seu dia: o que fez, com quem falou e como se sentiu.",
+      "payload": {
+        "min_words": 40,
+        "hint": "Use o pretérito: fui, hice, hablé, comí."
+      }
+    },
+    {
+      "external_id": "es-story_continuation-001",
+      "type": "story_continuation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "de_repente",
+        "darme_cuenta"
+      ],
+      "prompt": "Continue a história.",
+      "payload": {
+        "story": "Eran las once de la noche y Marta acababa de llegar a casa. Mientras buscaba las llaves, escuchó un ruido dentro del piso. De repente, la puerta se abrió sola...",
+        "required_terms": [
+          "de repente",
+          "se dio cuenta"
+        ],
+        "min_words": 60
+      }
+    },
+    {
+      "external_id": "es-image_writing-001",
+      "type": "image_writing",
+      "difficulty": "intermediate",
+      "concepts": [
+        "mientras"
+      ],
+      "prompt": "Descreva a cena: quem está nela, o que faz cada pessoa e como está o tempo.",
+      "payload": {
+        "image": "/static/img/parque.svg",
+        "image_alt": "Parque com uma pessoa lendo num banco, uma criança com uma pipa, um cachorro e um lago",
+        "required_terms": [
+          "mientras"
+        ],
+        "min_words": 40
+      }
+    },
+    {
+      "external_id": "es-reading_summary-001",
+      "type": "reading_summary",
+      "difficulty": "intermediate",
+      "concepts": [
+        "aunque",
+        "resulta_que"
+      ],
+      "prompt": "Leia, responda às perguntas e resuma em espanhol com suas palavras.",
+      "payload": {
+        "text": "Hace dos años, Diego dejó su trabajo en un banco para abrir una panadería en su barrio. Aunque todos le decían que era una locura, él llevaba meses preparando el plan. Los primeros meses fueron duros: se levantaba a las cuatro y apenas dormía. Sin embargo, poco a poco los vecinos empezaron a hacer cola cada mañana. Resulta que el pan de Diego lleva la receta de su abuela. Ahora suele vender todo antes del mediodía, y dice que no echa de menos la oficina.",
+        "questions": [
+          "¿Por qué fueron duros los primeros meses?",
+          "¿Qué tiene de especial el pan?"
+        ],
+        "min_words": 40
+      }
+    },
+    {
+      "external_id": "es-dictation-001",
+      "type": "dictation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "soler",
+        "a_menudo"
+      ],
+      "prompt": "Ouça e escreva o que foi dito.",
+      "payload": {
+        "text": "Suelo leer a menudo antes de dormir.",
+        "accepted_answers": [
+          "Suelo leer a menudo antes de dormir."
+        ],
+        "explanation": "Costumo ler com frequência antes de dormir."
+      }
+    },
+    {
+      "external_id": "es-audio_translation-001",
+      "type": "audio_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "apenas"
+      ],
+      "prompt": "Ouça e escreva o significado em português.",
+      "payload": {
+        "text": "Apenas lo conozco, pero me cae bien.",
+        "accepted_answers": [
+          "Mal o conheço, mas gosto dele.",
+          "Mal o conheço, mas vou com a cara dele."
+        ],
+        "explanation": "Apenas = mal, quase não. Caer bien = ser simpático a alguém."
+      }
+    },
+    {
+      "external_id": "es-listening_comprehension-001",
+      "type": "listening_comprehension",
+      "difficulty": "intermediate",
+      "concepts": [
+        "acabar_de",
+        "tener_ganas_de"
+      ],
+      "prompt": "Ouça o diálogo e responda.",
+      "payload": {
+        "text": "Hola, Lucía. ¿Tienes ganas de ir al cine esta noche? Lo siento, Pablo, acabo de salir del trabajo y estoy agotada. Además, mañana tengo que levantarme a las seis. Bueno, entonces vamos el sábado. ¡Perfecto! El sábado por la tarde estoy libre.",
+        "questions": [
+          {
+            "question": "¿Por qué Lucía no quiere ir esta noche?",
+            "options": [
+              "Está cansada",
+              "No le gusta el cine",
+              "Está enferma"
+            ],
+            "answer": "Está cansada"
+          },
+          {
+            "question": "¿Cuándo van a ir?",
+            "options": [
+              "Mañana a las seis",
+              "El sábado por la tarde",
+              "Esta noche"
+            ],
+            "answer": "El sábado por la tarde"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "es-phonetic_discrimination-001",
+      "type": "phonetic_discrimination",
+      "difficulty": "intermediate",
+      "concepts": [
+        "fonetica_r_rr"
+      ],
+      "prompt": "Qual palavra você ouviu?",
+      "payload": {
+        "text": "perro",
+        "options": [
+          "pero",
+          "perro"
+        ],
+        "answer": "perro",
+        "explanation": "Perro (cachorro) tem rr vibrante; pero (mas) tem um toque só."
+      }
+    },
+    {
+      "external_id": "es-phonetic_discrimination-002",
+      "type": "phonetic_discrimination",
+      "difficulty": "intermediate",
+      "concepts": [
+        "fonetica_r_rr"
+      ],
+      "prompt": "Qual palavra você ouviu?",
+      "payload": {
+        "text": "caro",
+        "options": [
+          "caro",
+          "carro"
+        ],
+        "answer": "caro",
+        "explanation": "Caro tem um toque simples; carro vibra."
+      }
+    },
+    {
+      "external_id": "es-phonetic_discrimination-003",
+      "type": "phonetic_discrimination",
+      "difficulty": "intermediate",
+      "concepts": [
+        "fonetica_acento"
+      ],
+      "prompt": "Qual palavra você ouviu?",
+      "payload": {
+        "text": "habló",
+        "options": [
+          "hablo",
+          "habló"
+        ],
+        "answer": "habló",
+        "explanation": "Hablo = eu falo. Habló = ele ou ela falou."
+      }
+    },
+    {
+      "external_id": "es-audio_cloze-001",
+      "type": "audio_cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "por_lo_menos"
+      ],
+      "prompt": "Ouça e complete a lacuna.",
+      "payload": {
+        "text": "Necesito dormir por lo menos siete horas.",
+        "transcript": "Necesito dormir ___ siete horas.",
+        "accepted_answers": [
+          "por lo menos"
+        ],
+        "explanation": "Por lo menos = pelo menos."
+      }
+    },
+    {
+      "external_id": "es-audio_cloze-002",
+      "type": "audio_cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "equivocarse",
+        "preterito_indefinido"
+      ],
+      "prompt": "Ouça e complete a lacuna.",
+      "payload": {
+        "text": "Creo que me equivoqué de calle.",
+        "transcript": "Creo que me ___ de calle.",
+        "accepted_answers": [
+          "equivoqué"
+        ],
+        "explanation": "Na primeira pessoa, c vira qu: equivoqué."
+      }
+    },
+    {
+      "external_id": "es-progressive_listening-001",
+      "type": "progressive_listening",
+      "difficulty": "intermediate",
+      "concepts": [
+        "resulta_que",
+        "suponer"
+      ],
+      "prompt": "Ouça nas três velocidades e escreva o significado em português.",
+      "payload": {
+        "text": "Supongo que no lo sabías, pero resulta que se casaron el año pasado.",
+        "accepted_answers": [
+          "Suponho que você não sabia, mas acontece que eles se casaram no ano passado."
+        ],
+        "speeds": [
+          0.6,
+          0.8,
+          1.0
+        ]
+      }
+    },
+    {
+      "external_id": "es-read_aloud-001",
+      "type": "read_aloud",
+      "difficulty": "intermediate",
+      "concepts": [
+        "fonetica_r_rr"
+      ],
+      "prompt": "Ouça o modelo, leia em voz alta e compare.",
+      "payload": {
+        "text": "El perro de Ramón corre rápido por la carretera, pero para cuando ve una rana.",
+        "explanation": "O r no começo da palavra também vibra: Ramón, rápido, rana."
+      }
+    },
+    {
+      "external_id": "es-oral_translation-001",
+      "type": "oral_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "echar_de_menos"
+      ],
+      "prompt": "Diga em espanhol e grave.",
+      "payload": {
+        "sentence": "Sinto saudade da comida da minha avó.",
+        "reference": "Echo de menos la comida de mi abuela."
+      }
+    },
+    {
+      "external_id": "es-monologue-001",
+      "type": "monologue",
+      "difficulty": "intermediate",
+      "concepts": [
+        "llevar_gerundio",
+        "me_cuesta"
+      ],
+      "prompt": "Fale sobre por que você está aprendendo espanhol e o que acha mais difícil.",
+      "payload": {
+        "seconds": 60,
+        "required_terms": [
+          "llevo",
+          "me cuesta"
+        ]
+      }
+    },
+    {
+      "external_id": "es-image_speaking-001",
+      "type": "image_speaking",
+      "difficulty": "intermediate",
+      "concepts": [
+        "mientras"
+      ],
+      "prompt": "Descreva a cena em voz alta, sem preparar antes.",
+      "payload": {
+        "image": "/static/img/cafe.svg",
+        "image_alt": "Café na calçada com duas pessoas conversando a uma mesa, um garçom com bandeja e chuva ao fundo",
+        "seconds": 45
+      }
+    },
+    {
+      "external_id": "es-debate-001",
+      "type": "debate",
+      "difficulty": "advanced",
+      "concepts": [
+        "aunque",
+        "sin_embargo"
+      ],
+      "prompt": "Defenda sua opinião: ¿Es mejor trabajar desde casa que en la oficina?",
+      "payload": {
+        "seconds": 120,
+        "counterarguments": [
+          "En casa es más difícil separar el trabajo de la vida personal.",
+          "Sin compañeros se aprende menos."
+        ],
+        "required_terms": [
+          "aunque",
+          "sin embargo"
+        ]
+      }
+    },
+    {
+      "external_id": "es-corrective_repetition-001",
+      "type": "corrective_repetition",
+      "difficulty": "beginner",
+      "concepts": [
+        "fonetica_r_rr",
+        "a_menudo"
+      ],
+      "prompt": "Ouça e repita cada frase três vezes.",
+      "payload": {
+        "phrases": [
+          "Corro a menudo por el barrio.",
+          "El carro rojo es caro.",
+          "Quiero aprovechar el verano."
+        ]
+      }
+    },
+    {
+      "external_id": "es-external_conversation-001",
+      "type": "external_conversation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "tener_ganas_de",
+        "soler"
+      ],
+      "prompt": "Converse por voz no ChatGPT e cole o relatório na tela Conversa.",
+      "payload": {
+        "topic": "planes para el fin de semana",
+        "goals": [
+          "Usar tener ganas de",
+          "Falar de hábitos com soler"
+        ]
+      }
+    }
+  ]
+}

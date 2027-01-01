@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lingue": {
+      "command": ".venv/bin/python",
+      "args": [
+        "mcp_server.py"
+      ]
+    }
+  }
+}

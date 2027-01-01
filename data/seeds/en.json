@@ -1,0 +1,1057 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "source": "seed",
+  "concepts": [
+    {
+      "key": "present_perfect_duration",
+      "term": "present perfect + for / since",
+      "kind": "grammar",
+      "explanation": "Ação que começou no passado e continua: I have lived here for two years. For + duração, since + ponto de partida.",
+      "translation": null
+    },
+    {
+      "key": "make_do",
+      "term": "make / do",
+      "kind": "vocabulary",
+      "explanation": "Make costuma ser criar ou produzir (make a mistake); do, executar tarefas (do homework).",
+      "translation": null
+    },
+    {
+      "key": "third_person_s",
+      "term": "terceira pessoa com -s",
+      "kind": "grammar",
+      "explanation": "No presente simples, he, she e it pedem -s: she works.",
+      "translation": null
+    },
+    {
+      "key": "used_to",
+      "term": "used to / be used to",
+      "kind": "grammar",
+      "explanation": "Used to + verbo = hábito do passado. Be used to + -ing = estar acostumado.",
+      "translation": null
+    },
+    {
+      "key": "prepositions_time",
+      "term": "in / on / at (tempo)",
+      "kind": "grammar",
+      "explanation": "In para meses e anos, on para dias, at para horas.",
+      "translation": null
+    },
+    {
+      "key": "false_friends",
+      "term": "false friends",
+      "kind": "vocabulary",
+      "explanation": "Palavras parecidas com o português, mas com outro sentido: actually = na verdade, pretend = fingir.",
+      "translation": null
+    },
+    {
+      "key": "phonetic_ship_sheep",
+      "term": "/ɪ/ e /iː/",
+      "kind": "phonetic",
+      "explanation": "Ship tem vogal curta e relaxada; sheep tem vogal longa.",
+      "translation": null
+    },
+    {
+      "key": "phonetic_th",
+      "term": "/θ/ e /t/",
+      "kind": "phonetic",
+      "explanation": "No th de think, a língua fica entre os dentes.",
+      "translation": null
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "although",
+      "translation": "embora",
+      "pronunciation": "ol-DHÔU",
+      "explanation": "",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "Although it was late, we kept working.",
+          "translation": "Embora fosse tarde, continuamos trabalhando."
+        },
+        {
+          "text": "I like it, although it is expensive.",
+          "translation": "Gosto dele, embora seja caro."
+        }
+      ]
+    },
+    {
+      "term": "however",
+      "translation": "entretanto",
+      "pronunciation": "rau-É-ver",
+      "explanation": "",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "It is difficult; however, I will try.",
+          "translation": "É difícil; entretanto, vou tentar."
+        },
+        {
+          "text": "I was tired; however, I went out.",
+          "translation": "Eu estava cansado; entretanto, saí."
+        }
+      ]
+    },
+    {
+      "term": "while",
+      "translation": "enquanto",
+      "pronunciation": "UÁIL",
+      "explanation": "",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "I listen to music while I work.",
+          "translation": "Escuto música enquanto trabalho."
+        },
+        {
+          "text": "She cooked while I studied.",
+          "translation": "Ela cozinhou enquanto eu estudava."
+        }
+      ]
+    },
+    {
+      "term": "still",
+      "translation": "ainda",
+      "pronunciation": "STÍL",
+      "explanation": "Still = algo que continua. Em frases negativas, yet é o mais comum: I haven't eaten yet.",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "I still have time.",
+          "translation": "Ainda tenho tempo."
+        },
+        {
+          "text": "Do you still live here?",
+          "translation": "Você ainda mora aqui?"
+        }
+      ]
+    },
+    {
+      "term": "at least",
+      "translation": "pelo menos",
+      "pronunciation": "at LÍST",
+      "explanation": "",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "You need to sleep at least seven hours.",
+          "translation": "Você precisa dormir pelo menos sete horas."
+        },
+        {
+          "text": "At least we tried.",
+          "translation": "Pelo menos tentamos."
+        }
+      ]
+    },
+    {
+      "term": "suddenly",
+      "translation": "de repente",
+      "pronunciation": "SÂ-den-li",
+      "explanation": "",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "Suddenly it started to rain.",
+          "translation": "De repente começou a chover."
+        },
+        {
+          "text": "The lights suddenly went out.",
+          "translation": "As luzes se apagaram de repente."
+        }
+      ]
+    },
+    {
+      "term": "realize",
+      "translation": "perceber",
+      "pronunciation": "RI-a-laiz",
+      "explanation": "Falso amigo: realize = perceber. Realizar costuma ser carry out ou accomplish.",
+      "kind": "vocabulary",
+      "examples": [
+        {
+          "text": "I didn't realize it was so late.",
+          "translation": "Não percebi que era tão tarde."
+        },
+        {
+          "text": "Did you realize the door was open?",
+          "translation": "Você percebeu que a porta estava aberta?"
+        }
+      ]
+    },
+    {
+      "term": "look forward to",
+      "translation": "esperar com ansiedade",
+      "pronunciation": "luk FÓR-uard tu",
+      "explanation": "Depois de to vem substantivo ou verbo com -ing.",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "I look forward to meeting you.",
+          "translation": "Estou ansioso para conhecer você."
+        },
+        {
+          "text": "We look forward to the holidays.",
+          "translation": "Estamos ansiosos pelas férias."
+        }
+      ]
+    },
+    {
+      "term": "end up",
+      "translation": "acabar (por fazer)",
+      "pronunciation": "end ÂP",
+      "explanation": "End up + verbo com -ing.",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "We always end up eating pizza.",
+          "translation": "Sempre acabamos comendo pizza."
+        },
+        {
+          "text": "You will end up alone.",
+          "translation": "Você vai acabar sozinho."
+        }
+      ]
+    },
+    {
+      "term": "run out of",
+      "translation": "ficar sem",
+      "pronunciation": "rân ÁUT ov",
+      "explanation": "",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "We often run out of milk.",
+          "translation": "Ficamos sem leite com frequência."
+        },
+        {
+          "text": "Don't run out of battery.",
+          "translation": "Não fique sem bateria."
+        }
+      ]
+    },
+    {
+      "term": "figure out",
+      "translation": "descobrir, entender",
+      "pronunciation": "FÍ-guiar áut",
+      "explanation": "",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "I need to figure out the problem.",
+          "translation": "Preciso entender o problema."
+        },
+        {
+          "text": "Can you figure out how it works?",
+          "translation": "Você consegue descobrir como isso funciona?"
+        }
+      ]
+    },
+    {
+      "term": "feel like",
+      "translation": "estar com vontade de",
+      "pronunciation": "fíl LÁIK",
+      "explanation": "Feel like + verbo com -ing.",
+      "kind": "expression",
+      "examples": [
+        {
+          "text": "I feel like going out tonight.",
+          "translation": "Estou com vontade de sair hoje à noite."
+        },
+        {
+          "text": "Do you feel like eating something?",
+          "translation": "Você está com vontade de comer alguma coisa?"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "external_id": "en-matching-001",
+      "type": "matching",
+      "difficulty": "beginner",
+      "concepts": [
+        "although",
+        "however",
+        "while",
+        "still",
+        "suddenly"
+      ],
+      "prompt": "Ligue cada palavra ao seu significado.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "although",
+            "right": "embora"
+          },
+          {
+            "left": "however",
+            "right": "entretanto"
+          },
+          {
+            "left": "while",
+            "right": "enquanto"
+          },
+          {
+            "left": "still",
+            "right": "ainda"
+          },
+          {
+            "left": "suddenly",
+            "right": "de repente"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "en-matching-002",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "false_friends"
+      ],
+      "prompt": "Cuidado com os falsos amigos: ligue ao significado real.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "actually",
+            "right": "na verdade"
+          },
+          {
+            "left": "pretend",
+            "right": "fingir"
+          },
+          {
+            "left": "library",
+            "right": "biblioteca"
+          },
+          {
+            "left": "parents",
+            "right": "pais"
+          },
+          {
+            "left": "push",
+            "right": "empurrar"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "en-matching-003",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "end_up",
+        "run_out_of",
+        "figure_out",
+        "look_forward_to",
+        "feel_like"
+      ],
+      "prompt": "Ligue cada expressão ao seu significado.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "end up",
+            "right": "acabar fazendo"
+          },
+          {
+            "left": "run out of",
+            "right": "ficar sem"
+          },
+          {
+            "left": "figure out",
+            "right": "descobrir"
+          },
+          {
+            "left": "look forward to",
+            "right": "esperar com ansiedade"
+          },
+          {
+            "left": "feel like",
+            "right": "estar com vontade de"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "en-matching-004",
+      "type": "matching",
+      "difficulty": "intermediate",
+      "concepts": [
+        "make_do"
+      ],
+      "prompt": "Make ou do? Ligue o início ao final correto.",
+      "payload": {
+        "pairs": [
+          {
+            "left": "make a",
+            "right": "mistake"
+          },
+          {
+            "left": "do the",
+            "right": "dishes"
+          },
+          {
+            "left": "make",
+            "right": "friends"
+          },
+          {
+            "left": "do your",
+            "right": "homework"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "en-cloze-001",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "present_perfect_duration"
+      ],
+      "prompt": "I have lived here ___ 2020.",
+      "payload": {
+        "options": [
+          "for",
+          "since",
+          "from"
+        ],
+        "accepted_answers": [
+          "since"
+        ],
+        "translation": "Moro aqui desde 2020.",
+        "explanation": "Since + ponto de partida; for + duração."
+      }
+    },
+    {
+      "external_id": "en-cloze-002",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "present_perfect_duration"
+      ],
+      "prompt": "She has been studying English ___ two years.",
+      "payload": {
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "accepted_answers": [
+          "for"
+        ],
+        "translation": "Ela estuda inglês há dois anos.",
+        "explanation": "For + duração."
+      }
+    },
+    {
+      "external_id": "en-cloze-003",
+      "type": "cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "look_forward_to"
+      ],
+      "prompt": "I'm looking forward to ___ you. (see)",
+      "payload": {
+        "accepted_answers": [
+          "seeing"
+        ],
+        "translation": "Estou ansioso para ver você.",
+        "explanation": "Aqui to é preposição, por isso o verbo vai para -ing."
+      }
+    },
+    {
+      "external_id": "en-cloze-004",
+      "type": "cloze",
+      "difficulty": "beginner",
+      "concepts": [
+        "prepositions_time"
+      ],
+      "prompt": "The meeting is ___ Monday.",
+      "payload": {
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "accepted_answers": [
+          "on"
+        ],
+        "translation": "A reunião é na segunda-feira.",
+        "explanation": "On para dias."
+      }
+    },
+    {
+      "external_id": "en-cloze-005",
+      "type": "cloze",
+      "difficulty": "beginner",
+      "concepts": [
+        "make_do"
+      ],
+      "prompt": "I think you ___ a mistake yesterday. (make / do)",
+      "payload": {
+        "accepted_answers": [
+          "made"
+        ],
+        "translation": "Acho que você cometeu um erro ontem.",
+        "explanation": "Make a mistake; no passado, made."
+      }
+    },
+    {
+      "external_id": "en-word_order-001",
+      "type": "word_order",
+      "difficulty": "intermediate",
+      "concepts": [
+        "present_perfect_duration"
+      ],
+      "prompt": "Monte a frase na ordem correta.",
+      "payload": {
+        "tokens": [
+          "here",
+          "have",
+          "for",
+          "I",
+          "worked",
+          "years",
+          "three"
+        ],
+        "accepted_answers": [
+          "I have worked here for three years."
+        ],
+        "translation": "Trabalho aqui há três anos."
+      }
+    },
+    {
+      "external_id": "en-word_order-002",
+      "type": "word_order",
+      "difficulty": "beginner",
+      "concepts": [
+        "still"
+      ],
+      "prompt": "Monte a pergunta na ordem correta.",
+      "payload": {
+        "tokens": [
+          "still",
+          "coffee",
+          "want",
+          "you",
+          "do",
+          "some"
+        ],
+        "accepted_answers": [
+          "Do you still want some coffee?"
+        ],
+        "translation": "Você ainda quer café?"
+      }
+    },
+    {
+      "external_id": "en-error_correction-001",
+      "type": "error_correction",
+      "difficulty": "beginner",
+      "concepts": [
+        "third_person_s"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "She work in a hospital.",
+        "accepted_answers": [
+          "She works in a hospital."
+        ],
+        "explanation": "He, she e it pedem -s no presente simples."
+      }
+    },
+    {
+      "external_id": "en-error_correction-002",
+      "type": "error_correction",
+      "difficulty": "intermediate",
+      "concepts": [
+        "present_perfect_duration"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "I live here since 2019.",
+        "accepted_answers": [
+          "I have lived here since 2019.",
+          "I've lived here since 2019.",
+          "I have been living here since 2019.",
+          "I've been living here since 2019."
+        ],
+        "explanation": "Ação que começou no passado e continua pede present perfect."
+      }
+    },
+    {
+      "external_id": "en-error_correction-003",
+      "type": "error_correction",
+      "difficulty": "beginner",
+      "concepts": [
+        "false_friends"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "I have 30 years old.",
+        "accepted_answers": [
+          "I am 30 years old.",
+          "I'm 30 years old.",
+          "I am 30.",
+          "I'm 30."
+        ],
+        "explanation": "Idade em inglês usa o verbo to be."
+      }
+    },
+    {
+      "external_id": "en-error_correction-004",
+      "type": "error_correction",
+      "difficulty": "intermediate",
+      "concepts": [
+        "feel_like"
+      ],
+      "prompt": "Corrija a frase.",
+      "payload": {
+        "sentence": "I feel like to eat pizza.",
+        "accepted_answers": [
+          "I feel like eating pizza."
+        ],
+        "explanation": "Feel like + verbo com -ing."
+      }
+    },
+    {
+      "external_id": "en-transformation-001",
+      "type": "transformation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "used_to"
+      ],
+      "prompt": "Reescreva com used to.",
+      "payload": {
+        "sentence": "I played football every weekend when I was a child.",
+        "accepted_answers": [
+          "I used to play football every weekend when I was a child."
+        ],
+        "explanation": "Used to + infinitivo sem to: hábito que acabou."
+      }
+    },
+    {
+      "external_id": "en-transformation-002",
+      "type": "transformation",
+      "difficulty": "beginner",
+      "concepts": [
+        "third_person_s"
+      ],
+      "prompt": "Troque I por he.",
+      "payload": {
+        "sentence": "I don't like coffee.",
+        "accepted_answers": [
+          "He doesn't like coffee.",
+          "He does not like coffee."
+        ],
+        "explanation": "Na negativa o -s vai para o auxiliar: doesn't like."
+      }
+    },
+    {
+      "external_id": "en-transformation-003",
+      "type": "transformation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "although"
+      ],
+      "prompt": "Junte as duas frases começando com although.",
+      "payload": {
+        "sentence": "It was raining. We went for a walk.",
+        "accepted_answers": [
+          "Although it was raining, we went for a walk."
+        ],
+        "explanation": "Com although não se usa but na mesma frase."
+      }
+    },
+    {
+      "external_id": "en-written_translation-001",
+      "type": "written_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "realize",
+        "false_friends"
+      ],
+      "prompt": "Traduza a frase.",
+      "payload": {
+        "sentence": "Na verdade, eu não percebi o erro.",
+        "accepted_answers": [
+          "Actually, I didn't realize the mistake.",
+          "Actually, I didn't notice the mistake.",
+          "Actually, I did not notice the mistake.",
+          "In fact, I didn't notice the mistake."
+        ],
+        "explanation": "Actually = na verdade. Com um objeto como mistake, notice é o mais natural."
+      }
+    },
+    {
+      "external_id": "en-written_translation-002",
+      "type": "written_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "run_out_of"
+      ],
+      "prompt": "Traduza a frase.",
+      "payload": {
+        "sentence": "Ficamos sem café esta manhã.",
+        "accepted_answers": [
+          "We ran out of coffee this morning."
+        ],
+        "explanation": "Run no passado: ran."
+      }
+    },
+    {
+      "external_id": "en-guided_writing-001",
+      "type": "guided_writing",
+      "difficulty": "intermediate",
+      "concepts": [
+        "while",
+        "at_least"
+      ],
+      "prompt": "Descreva sua rotina de um dia de trabalho.",
+      "payload": {
+        "required_terms": [
+          "usually",
+          "while",
+          "at least"
+        ],
+        "min_words": 50
+      }
+    },
+    {
+      "external_id": "en-guided_writing-002",
+      "type": "guided_writing",
+      "difficulty": "advanced",
+      "concepts": [
+        "end_up",
+        "figure_out",
+        "however"
+      ],
+      "prompt": "Conte sobre um problema que você resolveu.",
+      "payload": {
+        "required_terms": [
+          "however",
+          "figured out",
+          "ended up"
+        ],
+        "min_words": 70
+      }
+    },
+    {
+      "external_id": "en-diary-001",
+      "type": "diary",
+      "difficulty": "intermediate",
+      "concepts": [
+        "suddenly"
+      ],
+      "prompt": "Escreva sobre o seu dia: o que fez, com quem falou e como se sentiu.",
+      "payload": {
+        "min_words": 40,
+        "hint": "Use o passado: went, did, talked, felt."
+      }
+    },
+    {
+      "external_id": "en-story_continuation-001",
+      "type": "story_continuation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "suddenly",
+        "realize"
+      ],
+      "prompt": "Continue a história.",
+      "payload": {
+        "story": "It was almost midnight when Anna got home. While she was looking for her keys, she heard a noise inside the apartment. Suddenly, the door opened by itself...",
+        "required_terms": [
+          "suddenly",
+          "realized"
+        ],
+        "min_words": 60
+      }
+    },
+    {
+      "external_id": "en-image_writing-001",
+      "type": "image_writing",
+      "difficulty": "intermediate",
+      "concepts": [
+        "while"
+      ],
+      "prompt": "Descreva a cena: quem está nela, o que faz cada pessoa e como está o tempo.",
+      "payload": {
+        "image": "/static/img/parque.svg",
+        "image_alt": "Parque com uma pessoa lendo num banco, uma criança com uma pipa, um cachorro e um lago",
+        "required_terms": [
+          "while"
+        ],
+        "min_words": 40,
+        "hint": "Use o present continuous: she is reading."
+      }
+    },
+    {
+      "external_id": "en-reading_summary-001",
+      "type": "reading_summary",
+      "difficulty": "intermediate",
+      "concepts": [
+        "although",
+        "end_up"
+      ],
+      "prompt": "Leia, responda às perguntas e resuma em inglês com suas palavras.",
+      "payload": {
+        "text": "Two years ago, Daniel left his job at a bank to open a small bakery. Although everybody told him it was a crazy idea, he had been planning it for months. The beginning was hard: he got up at four and hardly slept. However, little by little, people started queuing outside every morning. It turns out that the bread is made with his grandmother's recipe. These days he usually sells everything before noon, and he says he doesn't miss the office at all.",
+        "questions": [
+          "Why was the beginning hard?",
+          "What is special about the bread?"
+        ],
+        "min_words": 40
+      }
+    },
+    {
+      "external_id": "en-dictation-001",
+      "type": "dictation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "at_least"
+      ],
+      "prompt": "Ouça e escreva o que foi dito.",
+      "payload": {
+        "text": "I try to read at least ten pages a day.",
+        "accepted_answers": [
+          "I try to read at least ten pages a day.",
+          "I try to read at least 10 pages a day."
+        ],
+        "explanation": "Tento ler pelo menos dez páginas por dia."
+      }
+    },
+    {
+      "external_id": "en-audio_translation-001",
+      "type": "audio_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "figure_out"
+      ],
+      "prompt": "Ouça e escreva o significado em português.",
+      "payload": {
+        "text": "I can't figure out what he wants.",
+        "accepted_answers": [
+          "Não consigo entender o que ele quer.",
+          "Não consigo descobrir o que ele quer."
+        ]
+      }
+    },
+    {
+      "external_id": "en-listening_comprehension-001",
+      "type": "listening_comprehension",
+      "difficulty": "intermediate",
+      "concepts": [
+        "feel_like"
+      ],
+      "prompt": "Ouça o diálogo e responda.",
+      "payload": {
+        "text": "Hi, Lucy. Do you feel like going to the movies tonight? Sorry, Paul, I just left work and I'm exhausted. Besides, I have to get up at six tomorrow. OK, let's go on Saturday then. Perfect! I'm free on Saturday afternoon.",
+        "questions": [
+          {
+            "question": "Why doesn't Lucy want to go tonight?",
+            "options": [
+              "She is tired",
+              "She doesn't like movies",
+              "She is sick"
+            ],
+            "answer": "She is tired"
+          },
+          {
+            "question": "When are they going?",
+            "options": [
+              "Tomorrow at six",
+              "On Saturday afternoon",
+              "Tonight"
+            ],
+            "answer": "On Saturday afternoon"
+          }
+        ]
+      }
+    },
+    {
+      "external_id": "en-phonetic_discrimination-001",
+      "type": "phonetic_discrimination",
+      "difficulty": "intermediate",
+      "concepts": [
+        "phonetic_ship_sheep"
+      ],
+      "prompt": "Qual palavra você ouviu?",
+      "payload": {
+        "text": "sheep",
+        "options": [
+          "ship",
+          "sheep"
+        ],
+        "answer": "sheep",
+        "explanation": "Sheep (ovelha) tem vogal longa; ship (navio), curta."
+      }
+    },
+    {
+      "external_id": "en-phonetic_discrimination-002",
+      "type": "phonetic_discrimination",
+      "difficulty": "intermediate",
+      "concepts": [
+        "phonetic_th"
+      ],
+      "prompt": "Qual palavra você ouviu?",
+      "payload": {
+        "text": "three",
+        "options": [
+          "tree",
+          "three"
+        ],
+        "answer": "three",
+        "explanation": "Three (três) começa com a língua entre os dentes; tree (árvore), não."
+      }
+    },
+    {
+      "external_id": "en-audio_cloze-001",
+      "type": "audio_cloze",
+      "difficulty": "intermediate",
+      "concepts": [
+        "look_forward_to"
+      ],
+      "prompt": "Ouça e complete a lacuna.",
+      "payload": {
+        "text": "We are looking forward to the weekend.",
+        "transcript": "We are ___ the weekend.",
+        "accepted_answers": [
+          "looking forward to"
+        ],
+        "explanation": "Look forward to = esperar com ansiedade."
+      }
+    },
+    {
+      "external_id": "en-progressive_listening-001",
+      "type": "progressive_listening",
+      "difficulty": "intermediate",
+      "concepts": [
+        "end_up"
+      ],
+      "prompt": "Ouça nas três velocidades e escreva o significado em português.",
+      "payload": {
+        "text": "We were going to cook, but we ended up ordering a pizza.",
+        "accepted_answers": [
+          "Íamos cozinhar, mas acabamos pedindo uma pizza.",
+          "Nós íamos cozinhar, mas acabamos pedindo uma pizza."
+        ],
+        "speeds": [
+          0.6,
+          0.8,
+          1.0
+        ]
+      }
+    },
+    {
+      "external_id": "en-read_aloud-001",
+      "type": "read_aloud",
+      "difficulty": "intermediate",
+      "concepts": [
+        "phonetic_th"
+      ],
+      "prompt": "Ouça o modelo, leia em voz alta e compare.",
+      "payload": {
+        "text": "I think these three things are worth thinking through.",
+        "explanation": "Há dois sons de th: surdo em think e sonoro em these."
+      }
+    },
+    {
+      "external_id": "en-oral_translation-001",
+      "type": "oral_translation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "look_forward_to"
+      ],
+      "prompt": "Diga em inglês e grave.",
+      "payload": {
+        "sentence": "Estou ansioso para conhecer sua família.",
+        "reference": "I'm looking forward to meeting your family."
+      }
+    },
+    {
+      "external_id": "en-monologue-001",
+      "type": "monologue",
+      "difficulty": "intermediate",
+      "concepts": [
+        "present_perfect_duration"
+      ],
+      "prompt": "Fale sobre o seu trabalho: o que faz, há quanto tempo e do que gosta.",
+      "payload": {
+        "seconds": 60,
+        "required_terms": [
+          "I have worked",
+          "for"
+        ]
+      }
+    },
+    {
+      "external_id": "en-image_speaking-001",
+      "type": "image_speaking",
+      "difficulty": "intermediate",
+      "concepts": [
+        "while"
+      ],
+      "prompt": "Descreva a cena em voz alta, sem preparar antes.",
+      "payload": {
+        "image": "/static/img/cafe.svg",
+        "image_alt": "Café na calçada com duas pessoas conversando a uma mesa, um garçom com bandeja e chuva ao fundo",
+        "seconds": 45
+      }
+    },
+    {
+      "external_id": "en-debate-001",
+      "type": "debate",
+      "difficulty": "advanced",
+      "concepts": [
+        "although",
+        "however"
+      ],
+      "prompt": "Defenda sua opinião: Is working from home better than working in an office?",
+      "payload": {
+        "seconds": 120,
+        "counterarguments": [
+          "At home it is harder to separate work from personal life.",
+          "You learn less without colleagues around."
+        ],
+        "required_terms": [
+          "although",
+          "however"
+        ]
+      }
+    },
+    {
+      "external_id": "en-corrective_repetition-001",
+      "type": "corrective_repetition",
+      "difficulty": "beginner",
+      "concepts": [
+        "phonetic_ship_sheep"
+      ],
+      "prompt": "Ouça e repita cada frase três vezes.",
+      "payload": {
+        "phrases": [
+          "The sheep is on the ship.",
+          "Please sit in this seat.",
+          "He lives where the leaves fall."
+        ]
+      }
+    },
+    {
+      "external_id": "en-external_conversation-001",
+      "type": "external_conversation",
+      "difficulty": "intermediate",
+      "concepts": [
+        "feel_like",
+        "look_forward_to"
+      ],
+      "prompt": "Converse por voz no ChatGPT e cole o relatório na tela Conversa.",
+      "payload": {
+        "topic": "weekend plans",
+        "goals": [
+          "Usar feel like + -ing",
+          "Usar look forward to"
+        ]
+      }
+    }
+  ]
+}

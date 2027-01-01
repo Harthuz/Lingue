@@ -1,0 +1,39 @@
+name: lingue
+services:
+  db:
+    image: postgres:17
+    container_name: lingue_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: lingue
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?rode ./setup.sh}
+      POSTGRES_DB: lingue
+    ports:
+      # Só neste computador: o celular fala apenas com a API.
+      - "127.0.0.1:5436:5432"
+    volumes:
+      - lingue_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lingue -d lingue"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build: ./backend
+    container_name: lingue_api
+    restart: unless-stopped
+    user: "${LINGUE_UID:-1000}:${LINGUE_GID:-1000}"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://lingue:${POSTGRES_PASSWORD}@db:5432/lingue
+      LINGUE_API_TOKEN: ${LINGUE_API_TOKEN:?rode ./setup.sh}
+      LINGUE_MEDIA_DIR: /media
+      TZ: ${TZ:-America/Sao_Paulo}
+    ports:
+      - "127.0.0.1:8790:8790"
+    volumes:
+      - ./data/media:/media
+volumes:
+  lingue_db:
